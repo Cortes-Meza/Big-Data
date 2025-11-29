@@ -1,0 +1,6 @@
+id_producto,nombre,categoria,precio,stock,valor_total
+101,Leche,Lacteos,1.99,50,99.5
+102,Pan,Panaderia,2.5,100,250.0
+103,Yogur Griego,Lacteos,3.2,75,240.0
+104,Manzanas,Frutas,4.5,200,900.0
+105,Pechuga de Pollo,Carnes,8.9,30,267.0
